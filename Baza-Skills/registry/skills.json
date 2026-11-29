@@ -444,6 +444,212 @@
       ],
       "status": "repository-local-not-runtime-verified",
       "verification": "First-party skill authored in repository. Runtime discovery pending."
+    },
+    {
+      "id": "video-editing-router",
+      "name": "Video Editing Router",
+      "category": "video-production",
+      "description": "Routes video tasks to the appropriate editing, captions, motion graphics, export and QA skills.",
+      "upstream": "https://github.com/iamaanahmad/agents-video-editing-skills",
+      "documentation": "https://github.com/iamaanahmad/agents-video-editing-skills",
+      "license": "MIT; original licence preserved at Baza-Skills/external/video/agents-video-editing-skills/LICENSE",
+      "upstream_ref": "main snapshot 2026-11-29; exact commit pin required before production",
+      "install_method": "Vendored skill at Baza-Skills/external/video/agents-video-editing-skills/video-editing-router/SKILL.md",
+      "install_commands": [],
+      "compatible_agents": [
+        "Agent Skills-compatible agents",
+        "Codex CLI",
+        "Claude Code"
+      ],
+      "status": "imported-not-activated",
+      "verification": "SKILL.md imported and MIT licence preserved. Dependencies and runtime discovery not yet verified."
+    },
+    {
+      "id": "video-planning",
+      "name": "Video Planning",
+      "category": "video-production",
+      "description": "Creates evidence-led briefs, scripts, storyboards, shot lists and asset checklists.",
+      "upstream": "https://github.com/iamaanahmad/agents-video-editing-skills",
+      "documentation": "https://github.com/iamaanahmad/agents-video-editing-skills",
+      "license": "MIT; original licence preserved at Baza-Skills/external/video/agents-video-editing-skills/LICENSE",
+      "upstream_ref": "main snapshot 2026-11-29; exact commit pin required before production",
+      "install_method": "Vendored skill at Baza-Skills/external/video/agents-video-editing-skills/video-planning/SKILL.md",
+      "install_commands": [],
+      "compatible_agents": [
+        "Agent Skills-compatible agents",
+        "Codex CLI",
+        "Claude Code"
+      ],
+      "status": "imported-not-activated",
+      "verification": "SKILL.md imported and MIT licence preserved. Dependencies and runtime discovery not yet verified."
+    },
+    {
+      "id": "ffmpeg-essentials",
+      "name": "FFmpeg Essentials",
+      "category": "video-production",
+      "description": "Performs media probing, trimming, joining, resizing, conversion, compression and audio/video transformations.",
+      "upstream": "https://github.com/iamaanahmad/agents-video-editing-skills",
+      "documentation": "https://github.com/iamaanahmad/agents-video-editing-skills",
+      "license": "MIT; original licence preserved at Baza-Skills/external/video/agents-video-editing-skills/LICENSE",
+      "upstream_ref": "main snapshot 2026-11-29; exact commit pin required before production",
+      "install_method": "Vendored skill at Baza-Skills/external/video/agents-video-editing-skills/ffmpeg-essentials/SKILL.md",
+      "install_commands": [],
+      "compatible_agents": [
+        "Agent Skills-compatible agents",
+        "Codex CLI",
+        "Claude Code"
+      ],
+      "status": "imported-not-activated",
+      "verification": "SKILL.md imported and MIT licence preserved. Dependencies and runtime discovery not yet verified."
+    },
+    {
+      "id": "captions-subtitles",
+      "name": "Captions and Subtitles",
+      "category": "video-production",
+      "description": "Transcribes, proofreads, translates and renders SRT/VTT/ASS captions.",
+      "upstream": "https://github.com/iamaanahmad/agents-video-editing-skills",
+      "documentation": "https://github.com/iamaanahmad/agents-video-editing-skills",
+      "license": "MIT; original licence preserved at Baza-Skills/external/video/agents-video-editing-skills/LICENSE",
+      "upstream_ref": "main snapshot 2026-11-29; exact commit pin required before production",
+      "install_method": "Vendored skill at Baza-Skills/external/video/agents-video-editing-skills/captions-subtitles/SKILL.md",
+      "install_commands": [],
+      "compatible_agents": [
+        "Agent Skills-compatible agents",
+        "Codex CLI",
+        "Claude Code"
+      ],
+      "status": "imported-not-activated",
+      "verification": "SKILL.md imported and MIT licence preserved. Dependencies and runtime discovery not yet verified."
+    },
+    {
+      "id": "vertical-shorts",
+      "name": "Vertical Shorts",
+      "category": "video-production",
+      "description": "Repurposes footage into 9:16 Reels, Shorts and TikTok edits with safe zones and hooks.",
+      "upstream": "https://github.com/iamaanahmad/agents-video-editing-skills",
+      "documentation": "https://github.com/iamaanahmad/agents-video-editing-skills",
+      "license": "MIT; original licence preserved at Baza-Skills/external/video/agents-video-editing-skills/LICENSE",
+      "upstream_ref": "main snapshot 2026-11-29; exact commit pin required before production",
+      "install_method": "Vendored skill at Baza-Skills/external/video/agents-video-editing-skills/vertical-shorts/SKILL.md",
+      "install_commands": [],
+      "compatible_agents": [
+        "Agent Skills-compatible agents",
+        "Codex CLI",
+        "Claude Code"
+      ],
+      "status": "imported-not-activated",
+      "verification": "SKILL.md imported and MIT licence preserved. Dependencies and runtime discovery not yet verified."
+    },
+    {
+      "id": "audio-mixing",
+      "name": "Audio Mixing",
+      "category": "video-production",
+      "description": "Balances narration, music, sound effects, loudness and audio transitions.",
+      "upstream": "https://github.com/iamaanahmad/agents-video-editing-skills",
+      "documentation": "https://github.com/iamaanahmad/agents-video-editing-skills",
+      "license": "MIT; original licence preserved at Baza-Skills/external/video/agents-video-editing-skills/LICENSE",
+      "upstream_ref": "main snapshot 2026-11-29; exact commit pin required before production",
+      "install_method": "Vendored skill at Baza-Skills/external/video/agents-video-editing-skills/audio-mixing/SKILL.md",
+      "install_commands": [],
+      "compatible_agents": [
+        "Agent Skills-compatible agents",
+        "Codex CLI",
+        "Claude Code"
+      ],
+      "status": "imported-not-activated",
+      "verification": "SKILL.md imported and MIT licence preserved. Dependencies and runtime discovery not yet verified."
+    },
+    {
+      "id": "platform-export",
+      "name": "Platform Export",
+      "category": "video-production",
+      "description": "Exports video masters and platform-specific deliverables.",
+      "upstream": "https://github.com/iamaanahmad/agents-video-editing-skills",
+      "documentation": "https://github.com/iamaanahmad/agents-video-editing-skills",
+      "license": "MIT; original licence preserved at Baza-Skills/external/video/agents-video-editing-skills/LICENSE",
+      "upstream_ref": "main snapshot 2026-11-29; exact commit pin required before production",
+      "install_method": "Vendored skill at Baza-Skills/external/video/agents-video-editing-skills/platform-export/SKILL.md",
+      "install_commands": [],
+      "compatible_agents": [
+        "Agent Skills-compatible agents",
+        "Codex CLI",
+        "Claude Code"
+      ],
+      "status": "imported-not-activated",
+      "verification": "SKILL.md imported and MIT licence preserved. Dependencies and runtime discovery not yet verified."
+    },
+    {
+      "id": "video-qa",
+      "name": "Video Quality Assurance",
+      "category": "video-production",
+      "description": "Validates codecs, dimensions, frame rate, duration, audio, captions and visual integrity.",
+      "upstream": "https://github.com/iamaanahmad/agents-video-editing-skills",
+      "documentation": "https://github.com/iamaanahmad/agents-video-editing-skills",
+      "license": "MIT; original licence preserved at Baza-Skills/external/video/agents-video-editing-skills/LICENSE",
+      "upstream_ref": "main snapshot 2026-11-29; exact commit pin required before production",
+      "install_method": "Vendored skill at Baza-Skills/external/video/agents-video-editing-skills/video-qa/SKILL.md",
+      "install_commands": [],
+      "compatible_agents": [
+        "Agent Skills-compatible agents",
+        "Codex CLI",
+        "Claude Code"
+      ],
+      "status": "imported-not-activated",
+      "verification": "SKILL.md imported and MIT licence preserved. Dependencies and runtime discovery not yet verified."
+    },
+    {
+      "id": "baza-video-editor-orchestrator",
+      "name": "Baza Video Editor Orchestrator",
+      "category": "video-production",
+      "description": "First-party Baza workflow from approved research to brand-compliant edit, quality assurance, platform exports and human-approved publishing.",
+      "upstream": null,
+      "license": "First-party Baza",
+      "install_method": "Repository-local skill at Baza-Skills/local/baza-video-editor-orchestrator/SKILL.md",
+      "install_commands": [],
+      "compatible_agents": [
+        "Baza coding agents"
+      ],
+      "status": "repository-local-not-runtime-verified",
+      "verification": "Created for Baza brand workflows; runtime discovery and end-to-end video test pending."
+    },
+    {
+      "id": "melvynx-video-agent-skills",
+      "name": "Melvynx Video Agent Skills",
+      "category": "video-production",
+      "description": "End-to-end short-form research, scripting, local editing, translation and optional social publishing workflow. Includes local rendering engine; publishing uses optional external Treg service.",
+      "upstream": "https://github.com/Melvynx/video-agent-skills",
+      "documentation": "https://github.com/Melvynx/video-agent-skills",
+      "license": "MIT repository metadata; audit full engine and transitive dependencies before import",
+      "upstream_ref": "main snapshot 2026-11-29; exact commit pin required",
+      "install_method": "Candidate for selective import after code/dependency and Treg publishing review",
+      "install_commands": [],
+      "compatible_agents": [
+        "Claude Code",
+        "Codex"
+      ],
+      "status": "review-required",
+      "verification": "README and selected SKILL.md files reviewed. Engine not imported or executed; Treg is an external publishing dependency."
+    },
+    {
+      "id": "remotion-official-skills",
+      "name": "Remotion Official Agent Skills",
+      "category": "video-production",
+      "description": "Official skills for Remotion video creation, animation, captions, studio, rendering, multimedia and SaaS integrations.",
+      "upstream": "https://github.com/remotion-dev/skills",
+      "documentation": "https://github.com/remotion-dev/skills",
+      "license": "Repository-level licence not found in this audit; verify commercial terms before copying or deploying",
+      "upstream_ref": "main snapshot 2026-11-29; exact commit pin required",
+      "install_method": "Review-only candidate; use official installation instructions after licence review",
+      "install_commands": [
+        "npx skills add remotion-dev/skills"
+      ],
+      "compatible_agents": [
+        "Agent Skills-compatible agents",
+        "Codex CLI",
+        "Claude Code"
+      ],
+      "status": "review-required",
+      "verification": "Official skill structure and router inspected; not vendored because repository-level licence and commercial usage terms require confirmation."
     }
   ]
 }
