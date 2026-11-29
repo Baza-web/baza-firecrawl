@@ -341,6 +341,55 @@
       ],
       "status": "imported-not-activated",
       "verification": "Selected skill instructions imported from upstream default branch snapshot 2026-11-29. Licence preserved. Runtime, compatibility and security review pending."
+    },
+    {
+      "id": "irina-marketing-skills",
+      "name": "Irina Marketing Skills",
+      "category": "marketing-growth",
+      "description": "49 marketing skills advertised upstream, including paid search/social, SEO and AI visibility. Candidate source only; individual skill files and licence need inspection before import.",
+      "upstream": "https://github.com/irinabuht12-oss/marketing-skills",
+      "documentation": "https://github.com/irinabuht12-oss/marketing-skills",
+      "license": "Unverified",
+      "upstream_ref": "main; inspect and pin before import",
+      "install_method": "Pending source and licence audit",
+      "install_commands": [],
+      "compatible_agents": [
+        "Claude Code (upstream claim); verify Codex/Agent Skills compatibility"
+      ],
+      "status": "review-required",
+      "verification": "Repository metadata checked 2026-11-29; approximately 8,500 stars shown by GitHub API. Skill files and licence not yet verified. Do not install."
+    },
+    {
+      "id": "ericosiu-ai-marketing-skills",
+      "name": "Eric Osiu AI Marketing Skills",
+      "category": "marketing-growth",
+      "description": "AI marketing workflows covering growth experiments, sales pipeline, content operations, outbound, SEO and finance automation.",
+      "upstream": "https://github.com/ericosiu/ai-marketing-skills",
+      "documentation": "https://github.com/ericosiu/ai-marketing-skills",
+      "license": "MIT (GitHub repository metadata)",
+      "upstream_ref": "main; pin exact commit before import",
+      "install_method": "Pending skill-folder and script audit",
+      "install_commands": [],
+      "compatible_agents": [
+        "Verify Agent Skills compatibility"
+      ],
+      "status": "review-required",
+      "verification": "Repository metadata checked 2026-11-29; approximately 3,890 stars. Individual skill files and executable scripts still require inspection."
+    },
+    {
+      "id": "aaron-marketing-team-skills",
+      "name": "Aaron Marketing Team Skills",
+      "category": "marketing-growth",
+      "description": "Screenshot describes 120 marketing skills and an eight-agent marketing team across narrative, SEO/GEO, social and related disciplines. Exact repository slug is cropped in the screenshot and has not been verified.",
+      "upstream": null,
+      "documentation": null,
+      "license": "Unknown",
+      "upstream_ref": null,
+      "install_method": "Blocked pending exact repository URL",
+      "install_commands": [],
+      "compatible_agents": [],
+      "status": "needs-source-url",
+      "verification": "Do not guess repository identity from a truncated screenshot."
     }
   ]
 }
