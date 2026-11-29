@@ -44,6 +44,27 @@
       ],
       "status": "source-repository-present",
       "verification": "Repository fork exists; runtime deployment and integration are not yet verified."
+    },
+    {
+      "id": "corey-haines-marketing-skills",
+      "name": "Corey Haines Marketing Skills (12 selected)",
+      "category": "marketing-growth",
+      "description": "Selected marketing agent skills covering product marketing, SEO, AI SEO, content strategy, copywriting, social, influencer marketing, email, analytics, CRO, competitor research and marketing ideas.",
+      "upstream": "https://github.com/coreyhaines31/marketingskills",
+      "documentation": "https://github.com/coreyhaines31/marketingskills#installation",
+      "license": "MIT (original licence copied into Baza-Skills/external/marketing/corey-haines/LICENSE)",
+      "upstream_ref": "main snapshot inspected 2026-11-29; source commit should be pinned before production release",
+      "install_method": "Vendored SKILL.md files in Baza-Skills/external/marketing/corey-haines/",
+      "install_commands": [],
+      "compatible_agents": [
+        "Codex CLI",
+        "Claude Code",
+        "Cursor",
+        "Windsurf",
+        "other Agent Skills-compatible agents"
+      ],
+      "status": "imported-not-activated",
+      "verification": "12 SKILL.md files copied and source licence/provenance recorded. Agent discovery/activation and runtime tests are pending."
     }
   ]
 }
