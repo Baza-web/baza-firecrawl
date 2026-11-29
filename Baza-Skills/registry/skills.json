@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0.0",
+  "library": "Baza Development Skills Library",
+  "repository": "Baza-web/baza-firecrawl",
+  "skills": [
+    {
+      "id": "ui-ux-pro-max",
+      "name": "UI/UX Pro Max",
+      "category": "design-frontend",
+      "description": "Design-system generation and UI/UX guidance for professional interfaces.",
+      "upstream": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "documentation": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill#installation",
+      "license": "MIT (verify upstream LICENSE at the pinned revision before vendoring)",
+      "upstream_ref": "main (pin a release/commit before production use)",
+      "install_method": "npm CLI",
+      "install_commands": [
+        "npm install -g ui-ux-pro-max-cli",
+        "uipro init --ai universal"
+      ],
+      "compatible_agents": [
+        "Universal Agent Standard",
+        "Codex CLI",
+        "GitHub Copilot",
+        "Claude Code",
+        "Cursor",
+        "Windsurf"
+      ],
+      "status": "catalogued-not-installed",
+      "verification": "Not yet installed or runtime-tested in this repository. The CLI installer must be run from the project workspace and its output reviewed."
+    },
+    {
+      "id": "firecrawl",
+      "name": "Firecrawl",
+      "category": "research-crawling",
+      "description": "Website search, crawl, scrape and extraction infrastructure already present in this repository.",
+      "upstream": "https://github.com/firecrawl/firecrawl",
+      "documentation": "https://docs.firecrawl.dev/",
+      "license": "AGPL-3.0 for the Firecrawl repository; review obligations before distributing modified self-hosted services.",
+      "upstream_ref": "This fork's current base; pin exact commit for deployment.",
+      "install_method": "Existing repository service; not an agent skill installation",
+      "compatible_agents": [
+        "Baza backend services",
+        "MCP-compatible agents"
+      ],
+      "status": "source-repository-present",
+      "verification": "Repository fork exists; runtime deployment and integration are not yet verified."
+    }
+  ]
+}
