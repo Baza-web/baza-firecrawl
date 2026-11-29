@@ -28,3 +28,7 @@ Before planning or implementing work, inspect `Baza-Skills/README.md` and `Baza-
 - For browser-based UI verification, use the approved browser-testing workflow where its dependencies are installed. Never run tests against production or perform destructive actions without approval.
 - For multi-disciplinary work, follow `Baza-Skills/local/baza-ai-team-orchestrator/SKILL.md` and `Baza-AI-TEAM.md`.
 - Require tests and evidence for completion claims. Human approval remains mandatory for publishing, customer messages, spending, live store changes and production deployment.
+
+
+## Video production tasks
+For any request to research, script, edit, caption, render, export or prepare publishing for a video, read `Baza-Skills/local/baza-video-editor-orchestrator/SKILL.md` first. Then load only the relevant imported video skills from `Baza-Skills/external/video/agents-video-editing-skills/` (router, planning, FFmpeg, captions, vertical shorts, audio mixing, platform export and QA). Preserve raw assets, verify media rights, test runtime dependencies, and require human approval before public publishing.
