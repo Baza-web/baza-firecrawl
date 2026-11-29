@@ -125,6 +125,222 @@
       ],
       "status": "imported-not-activated",
       "verification": "TDD skill and two supporting reference documents imported with original licence. Runtime tests pending."
+    },
+    {
+      "id": "obra-superpowers",
+      "name": "Superpowers (8 selected)",
+      "category": "software-engineering",
+      "description": "Brainstorming, planning, execution, TDD, debugging, verification, code review and Git worktrees.",
+      "upstream": "https://github.com/obra/superpowers",
+      "license": "MIT; source licence preserved under Baza-Skills/external/_licenses/superpowers/LICENSE",
+      "install_method": "Selected upstream SKILL.md files vendored under Baza-Skills/external/",
+      "install_commands": [],
+      "compatible_agents": [
+        "Codex CLI",
+        "Claude Code",
+        "Cursor",
+        "other Agent Skills-compatible agents"
+      ],
+      "status": "imported-not-activated",
+      "verification": "Selected skill instructions imported from upstream default branch snapshot 2026-11-29. Licence preserved. Runtime, compatibility and security review pending."
+    },
+    {
+      "id": "addyosmani-agent-skills",
+      "name": "Addy Osmani Agent Skills (5 selected)",
+      "category": "software-engineering",
+      "description": "Spec-driven development, incremental implementation, security, performance, frontend and API engineering, observability.",
+      "upstream": "https://github.com/addyosmani/agent-skills",
+      "license": "MIT; source licence preserved under Baza-Skills/external/_licenses/agent-skills/LICENSE",
+      "install_method": "Selected upstream SKILL.md files vendored under Baza-Skills/external/",
+      "install_commands": [],
+      "compatible_agents": [
+        "Codex CLI",
+        "Claude Code",
+        "Cursor",
+        "other Agent Skills-compatible agents"
+      ],
+      "status": "imported-not-activated",
+      "verification": "Selected skill instructions imported from upstream default branch snapshot 2026-11-29. Licence preserved. Runtime, compatibility and security review pending."
+    },
+    {
+      "id": "vercel-agent-skills",
+      "name": "Vercel Agent Skills (3 selected)",
+      "category": "frontend",
+      "description": "React best practices, web design guidelines and composition patterns.",
+      "upstream": "https://github.com/vercel-labs/agent-skills",
+      "license": "License pending verification; imported but quarantined; source licence preserved under Baza-Skills/external/_licenses/agent-skills/LICENSE",
+      "install_method": "Selected upstream SKILL.md files vendored under Baza-Skills/external/",
+      "install_commands": [],
+      "compatible_agents": [
+        "Codex CLI",
+        "Claude Code",
+        "Cursor",
+        "other Agent Skills-compatible agents"
+      ],
+      "status": "imported-quarantined",
+      "verification": "Three skill files imported; root licence not found during this pass. Do not activate or redistribute until licence terms are verified."
+    },
+    {
+      "id": "graphify",
+      "name": "Graphify Codebase Knowledge Graph",
+      "category": "knowledge",
+      "description": "Build a navigable knowledge graph from code and documentation.",
+      "upstream": "https://github.com/Graphify-Labs/graphify",
+      "license": "Apache-2.0; source licence preserved under Baza-Skills/external/_licenses/graphify/LICENSE",
+      "install_method": "Selected upstream SKILL.md files vendored under Baza-Skills/external/",
+      "install_commands": [],
+      "compatible_agents": [
+        "Codex CLI",
+        "Claude Code",
+        "Cursor",
+        "other Agent Skills-compatible agents"
+      ],
+      "status": "imported-not-activated",
+      "verification": "Selected skill instructions imported from upstream default branch snapshot 2026-11-29. Licence preserved. Runtime, compatibility and security review pending."
+    },
+    {
+      "id": "cloudflare-security-audit",
+      "name": "Cloudflare Security Audit",
+      "category": "security",
+      "description": "Structured security audit with coverage tracking, independent candidate verification and evidence-based reporting.",
+      "upstream": "https://github.com/cloudflare/security-audit-skill",
+      "license": "MIT; source licence preserved under Baza-Skills/external/_licenses/security-audit-skill/LICENSE",
+      "install_method": "Selected upstream SKILL.md files vendored under Baza-Skills/external/",
+      "install_commands": [],
+      "compatible_agents": [
+        "Codex CLI",
+        "Claude Code",
+        "Cursor",
+        "other Agent Skills-compatible agents"
+      ],
+      "status": "imported-not-activated",
+      "verification": "Selected skill instructions imported from upstream default branch snapshot 2026-11-29. Licence preserved. Runtime, compatibility and security review pending."
+    },
+    {
+      "id": "claude-seo-selected",
+      "name": "Claude SEO (4 selected)",
+      "category": "marketing-seo",
+      "description": "SEO audits, ecommerce SEO, GEO and content brief workflows.",
+      "upstream": "https://github.com/AgriciDaniel/claude-seo",
+      "license": "MIT; source licence preserved under Baza-Skills/external/_licenses/claude-seo/LICENSE",
+      "install_method": "Selected upstream SKILL.md files vendored under Baza-Skills/external/",
+      "install_commands": [],
+      "compatible_agents": [
+        "Codex CLI",
+        "Claude Code",
+        "Cursor",
+        "other Agent Skills-compatible agents"
+      ],
+      "status": "imported-not-activated",
+      "verification": "Selected skill instructions imported from upstream default branch snapshot 2026-11-29. Licence preserved. Runtime, compatibility and security review pending."
+    },
+    {
+      "id": "corey-marketing-selected",
+      "name": "Corey Haines Marketing Skills (4 selected)",
+      "category": "marketing",
+      "description": "Content strategy, conversion optimisation, analytics and competitor research.",
+      "upstream": "https://github.com/coreyhaines31/marketingskills",
+      "license": "MIT; source licence preserved under Baza-Skills/external/_licenses/marketingskills/LICENSE",
+      "install_method": "Selected upstream SKILL.md files vendored under Baza-Skills/external/",
+      "install_commands": [],
+      "compatible_agents": [
+        "Codex CLI",
+        "Claude Code",
+        "Cursor",
+        "other Agent Skills-compatible agents"
+      ],
+      "status": "imported-not-activated",
+      "verification": "Selected skill instructions imported from upstream default branch snapshot 2026-11-29. Licence preserved. Runtime, compatibility and security review pending."
+    },
+    {
+      "id": "planning-with-files",
+      "name": "Planning with Files",
+      "category": "agent-orchestration",
+      "description": "Persist task plans, findings and progress across long-running agent sessions.",
+      "upstream": "https://github.com/OthmanAdi/planning-with-files",
+      "license": "MIT; source licence preserved under Baza-Skills/external/_licenses/planning-with-files/LICENSE",
+      "install_method": "Selected upstream SKILL.md files vendored under Baza-Skills/external/",
+      "install_commands": [],
+      "compatible_agents": [
+        "Codex CLI",
+        "Claude Code",
+        "Cursor",
+        "other Agent Skills-compatible agents"
+      ],
+      "status": "imported-not-activated",
+      "verification": "Selected skill instructions imported from upstream default branch snapshot 2026-11-29. Licence preserved. Runtime, compatibility and security review pending."
+    },
+    {
+      "id": "pm-skills-selected",
+      "name": "Product Management Skills (4 selected)",
+      "category": "product",
+      "description": "PRD creation, prioritisation, SQL analytics and intended-vs-implemented reviews.",
+      "upstream": "https://github.com/phuryn/pm-skills",
+      "license": "MIT; source licence preserved under Baza-Skills/external/_licenses/pm-skills/LICENSE",
+      "install_method": "Selected upstream SKILL.md files vendored under Baza-Skills/external/",
+      "install_commands": [],
+      "compatible_agents": [
+        "Codex CLI",
+        "Claude Code",
+        "Cursor",
+        "other Agent Skills-compatible agents"
+      ],
+      "status": "imported-not-activated",
+      "verification": "Selected skill instructions imported from upstream default branch snapshot 2026-11-29. Licence preserved. Runtime, compatibility and security review pending."
+    },
+    {
+      "id": "archify-selected",
+      "name": "Archify (2 selected)",
+      "category": "documentation",
+      "description": "Architecture visualization and codebase simplification workflows.",
+      "upstream": "https://github.com/tt-a1i/archify",
+      "license": "Apache-2.0; source licence preserved under Baza-Skills/external/_licenses/archify/LICENSE",
+      "install_method": "Selected upstream SKILL.md files vendored under Baza-Skills/external/",
+      "install_commands": [],
+      "compatible_agents": [
+        "Codex CLI",
+        "Claude Code",
+        "Cursor",
+        "other Agent Skills-compatible agents"
+      ],
+      "status": "imported-not-activated",
+      "verification": "Selected skill instructions imported from upstream default branch snapshot 2026-11-29. Licence preserved. Runtime, compatibility and security review pending."
+    },
+    {
+      "id": "context-engineering-selected",
+      "name": "Context Engineering (3 selected)",
+      "category": "agent-orchestration",
+      "description": "Context optimization, multi-agent patterns and harness engineering.",
+      "upstream": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering",
+      "license": "MIT; source licence preserved under Baza-Skills/external/_licenses/Agent-Skills-for-Context-Engineering/LICENSE",
+      "install_method": "Selected upstream SKILL.md files vendored under Baza-Skills/external/",
+      "install_commands": [],
+      "compatible_agents": [
+        "Codex CLI",
+        "Claude Code",
+        "Cursor",
+        "other Agent Skills-compatible agents"
+      ],
+      "status": "imported-not-activated",
+      "verification": "Selected skill instructions imported from upstream default branch snapshot 2026-11-29. Licence preserved. Runtime, compatibility and security review pending."
+    },
+    {
+      "id": "baoyu-content-selected",
+      "name": "Baoyu Content Skills (2 selected)",
+      "category": "content",
+      "description": "Article illustration and infographic production workflows.",
+      "upstream": "https://github.com/JimLiu/baoyu-skills",
+      "license": "MIT; source licence preserved under Baza-Skills/external/_licenses/baoyu-skills/LICENSE",
+      "install_method": "Selected upstream SKILL.md files vendored under Baza-Skills/external/",
+      "install_commands": [],
+      "compatible_agents": [
+        "Codex CLI",
+        "Claude Code",
+        "Cursor",
+        "other Agent Skills-compatible agents"
+      ],
+      "status": "imported-not-activated",
+      "verification": "Selected skill instructions imported from upstream default branch snapshot 2026-11-29. Licence preserved. Runtime, compatibility and security review pending."
     }
   ]
 }
