@@ -390,6 +390,60 @@
       "compatible_agents": [],
       "status": "needs-source-url",
       "verification": "Do not guess repository identity from a truncated screenshot."
+    },
+    {
+      "id": "supabase-postgres-best-practices",
+      "name": "Supabase Postgres Best Practices",
+      "category": "database-security",
+      "description": "PostgreSQL schema, migration, indexing, RLS, pooling and query-performance guidance; applicable to PostgreSQL hosted anywhere, with provider-specific examples adapted.",
+      "upstream": "https://github.com/supabase/agent-skills",
+      "documentation": "https://github.com/supabase/agent-skills",
+      "license": "MIT; original licence preserved",
+      "upstream_ref": "main snapshot 2026-11-29; source version 1.1.1; pin exact commit before release",
+      "install_method": "Vendored SKILL.md and selected reference notes under Baza-Skills/external/database/supabase-postgres-best-practices/",
+      "install_commands": [],
+      "compatible_agents": [
+        "Agent Skills-compatible agents",
+        "Codex CLI",
+        "Claude Code",
+        "Cursor"
+      ],
+      "status": "imported-not-activated",
+      "verification": "Skill, MIT notice and selected schema/RLS/index/pooling/pagination/diagnostic references imported. Runtime discovery and database-specific tests pending."
+    },
+    {
+      "id": "anthropic-webapp-testing",
+      "name": "Anthropic Web Application Testing",
+      "category": "testing-quality",
+      "description": "Playwright-based local web application testing, browser reconnaissance, UI interaction, screenshots and console-log inspection.",
+      "upstream": "https://github.com/anthropics/skills",
+      "documentation": "https://github.com/anthropics/skills/tree/main/skills/webapp-testing",
+      "license": "Apache-2.0; original licence preserved",
+      "upstream_ref": "main snapshot 2026-11-29; pin exact commit before release",
+      "install_method": "Vendored SKILL.md and LICENSE under Baza-Skills/external/testing/anthropic-webapp-testing/",
+      "install_commands": [],
+      "compatible_agents": [
+        "Agent Skills-compatible agents",
+        "Codex CLI",
+        "Claude Code"
+      ],
+      "status": "imported-not-activated",
+      "verification": "Skill instructions and Apache licence imported. Helper scripts/examples are not yet vendored; install Playwright and verify runtime before use."
+    },
+    {
+      "id": "baza-skill-governance",
+      "name": "Baza Skill Governance",
+      "category": "agent-governance",
+      "description": "First-party Baza workflow for skill intake, licence/security review, quality scoring, source pinning, validation, evaluation and activation states.",
+      "upstream": null,
+      "license": "Proprietary first-party Baza instructions",
+      "install_method": "Local first-party skill in Baza-Skills/local/baza-skill-governance/",
+      "install_commands": [],
+      "compatible_agents": [
+        "Baza coding agents"
+      ],
+      "status": "repository-local-not-runtime-verified",
+      "verification": "First-party skill authored in repository. Runtime discovery pending."
     }
   ]
 }
