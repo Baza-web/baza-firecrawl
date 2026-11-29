@@ -65,6 +65,26 @@
       ],
       "status": "imported-not-activated",
       "verification": "12 SKILL.md files copied and source licence/provenance recorded. Agent discovery/activation and runtime tests are pending."
+    },
+    {
+      "id": "bergside-awesome-design-skills",
+      "name": "Bergside Awesome Design Skills (6 selected)",
+      "category": "design-frontend",
+      "description": "Six alternative design-system skill sets: premium, minimal, editorial, refined, sleek and professional. Each includes SKILL.md and DESIGN.md.",
+      "upstream": "https://github.com/bergside/awesome-design-skills",
+      "documentation": "https://github.com/bergside/awesome-design-skills#readme",
+      "license": "MIT (original licence preserved in Baza-Skills/external/design/bergside/LICENSE)",
+      "upstream_ref": "main snapshot inspected 2026-11-29; pin exact upstream commit before production release",
+      "install_method": "Vendored SKILL.md and DESIGN.md files in Baza-Skills/external/design/bergside/",
+      "install_commands": [],
+      "compatible_agents": [
+        "Codex CLI",
+        "Claude Code",
+        "Cursor",
+        "other Agent Skills-compatible agents"
+      ],
+      "status": "imported-not-activated",
+      "verification": "Six design systems copied with both SKILL.md and DESIGN.md; licence and provenance recorded. Agent discovery and runtime tests pending."
     }
   ]
 }
