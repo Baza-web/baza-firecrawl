@@ -85,6 +85,46 @@
       ],
       "status": "imported-not-activated",
       "verification": "Six design systems copied with both SKILL.md and DESIGN.md; licence and provenance recorded. Agent discovery and runtime tests pending."
+    },
+    {
+      "id": "trystan-product-engineer-skills",
+      "name": "Product Engineer Skills (10 selected)",
+      "category": "product-engineering",
+      "description": "Feature briefs, happy/unhappy path audits, UX flow tests, analytics instrumentation, A/B test design, accessibility, UX review, launch review and adoption planning.",
+      "upstream": "https://github.com/Trystan-SA/product-engineer-skills",
+      "documentation": "https://github.com/Trystan-SA/product-engineer-skills#readme",
+      "license": "MIT (original licence preserved in Baza-Skills/external/product-engineering/trystan-sa/LICENSE)",
+      "upstream_ref": "main snapshot inspected 2026-11-29; pin exact source commit before production release",
+      "install_method": "Vendored SKILL.md files in Baza-Skills/external/product-engineering/trystan-sa/",
+      "install_commands": [],
+      "compatible_agents": [
+        "Codex CLI",
+        "Claude Code",
+        "Cursor",
+        "other Agent Skills-compatible agents"
+      ],
+      "status": "imported-not-activated",
+      "verification": "10 skill instruction files imported with licence and provenance. Runtime and agent discovery tests pending."
+    },
+    {
+      "id": "matt-pocock-tdd",
+      "name": "Matt Pocock Test-Driven Development",
+      "category": "testing-quality",
+      "description": "TDD guidance plus practical references for writing behavior-focused tests and deciding when to mock.",
+      "upstream": "https://github.com/mattpocock/skills",
+      "documentation": "https://github.com/mattpocock/skills#readme",
+      "license": "MIT (original licence preserved in Baza-Skills/external/testing/matt-pocock/LICENSE)",
+      "upstream_ref": "main snapshot inspected 2026-11-29; pin exact source commit before production release",
+      "install_method": "Vendored SKILL.md and supporting markdown references in Baza-Skills/external/testing/matt-pocock/tdd/",
+      "install_commands": [],
+      "compatible_agents": [
+        "Codex CLI",
+        "Claude Code",
+        "Cursor",
+        "other Agent Skills-compatible agents"
+      ],
+      "status": "imported-not-activated",
+      "verification": "TDD skill and two supporting reference documents imported with original licence. Runtime tests pending."
     }
   ]
 }
